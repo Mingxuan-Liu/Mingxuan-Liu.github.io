@@ -68,13 +68,13 @@ Dark mode overrides live in the `:root[data-theme="dark"]` block right below.
 Change it in one file, then copy it across; mark the current page with
 `aria-current="page"`.
 
-## Multiphase turbulence manuscript and media
+## Multiphase turbulence preprint and media
 
-The completed manuscript is introduced on `index.html`, `research/multiphase.html`,
-and `publications.html#filament-heating`. It is listed separately from refereed
-publications. No manuscript PDF or TeX source is included. When the arXiv URL is
-available, add it to the marked `.ref-links` blocks in the multiphase project and publications,
-update the status text and the publication's JSON-LD, and update the sitemap dates.
+The preprint *Preferential Dissipative Heating of Cold Gas in Magnetized Multiphase
+Turbulence* is available at <https://arxiv.org/abs/2612.12172>. It is introduced on
+`index.html`, `research/multiphase.html`, and `publications.html#filament-heating`,
+with matching Chinese editions under `zh/`. Public paper links point to arXiv.
+The publication listing identifies it as a preprint.
 
 - `assets/multiphase/1024/evolution.mp4` is the updated 24-second H.264 movie
   from `1024_eta8e-4`, at 2880 × 2160 pixels and 30 fps. Native simulation resolution
@@ -152,8 +152,8 @@ Then open <http://localhost:4173>.
 when a page changes materially. Every page carries a canonical URL, Open Graph and
 Twitter tags, and `rel="me"` links to ORCID / Scholar / GitHub; `index.html` carries a
 schema.org `@graph` (WebSite + ProfilePage + Person) and `publications.html` describes
-the two published papers and the completed manuscript as `ScholarlyArticle`, with
-the manuscript's status explicitly identified.
+the two published papers and the arXiv preprint as `ScholarlyArticle`, with
+the preprint status explicitly identified.
 
 ## Pet counter
 

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>多相湍流中 Hα 纤维状结构的加热｜刘明轩</title>
-<meta name="description" content="刘明轩通过三维模拟研究欧姆耗散和黏性耗散如何加热星系团中的 Hα 纤维状结构，并提供原始分辨率的辐射图像和交互式三维视图。">
+<title>多相湍流中的冷气体加热｜刘明轩</title>
+<meta name="description" content="磁化湍流如何优先加热冷气体？这里介绍刘明轩的 arXiv 预印本，并提供模拟图像和交互式三维视图。">
 <meta name="author" content="Mingxuan Liu, Yijun Liu">
 <link rel="canonical" href="https://mingxuan-liu.github.io/zh/research/multiphase.html">
 <link rel="alternate" hreflang="en" href="https://mingxuan-liu.github.io/research/multiphase.html">
@@ -16,15 +16,15 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:url" content="https://mingxuan-liu.github.io/zh/research/multiphase.html">
-<meta property="og:title" content="多相湍流中 Hα 纤维状结构的加热｜刘明轩">
-<meta property="og:description" content="刘明轩通过三维模拟研究欧姆耗散和黏性耗散如何加热星系团中的 Hα 纤维状结构，并提供原始分辨率的辐射图像和交互式三维视图。">
+<meta property="og:title" content="多相湍流中的冷气体加热｜刘明轩">
+<meta property="og:description" content="磁化湍流如何优先加热冷气体？这里介绍刘明轩的 arXiv 预印本，并提供模拟图像和交互式三维视图。">
 <meta property="og:image" content="https://mingxuan-liu.github.io/img/pubs/filament-cover-2048-ohmic.webp">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="862">
 <meta property="og:image:alt" content="2048³ 网格模拟中，温度、磁场强度和欧姆加热率分别勾勒出星系团中的纤维状结构。">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="多相湍流中 Hα 纤维状结构的加热｜刘明轩">
-<meta name="twitter:description" content="刘明轩通过三维模拟研究欧姆耗散和黏性耗散如何加热星系团中的 Hα 纤维状结构，并提供原始分辨率的辐射图像和交互式三维视图。">
+<meta name="twitter:title" content="多相湍流中的冷气体加热｜刘明轩">
+<meta name="twitter:description" content="磁化湍流如何优先加热冷气体？这里介绍刘明轩的 arXiv 预印本，并提供模拟图像和交互式三维视图。">
 <meta name="twitter:image" content="https://mingxuan-liu.github.io/img/pubs/filament-cover-2048-ohmic.webp">
 <meta name="twitter:image:alt" content="2048³ 网格模拟中，温度、磁场强度和欧姆加热率分别勾勒出星系团中的纤维状结构。">
 <link rel="me" href="https://orcid.org/0009-0009-1522-9581">
@@ -33,7 +33,7 @@
 <link rel="icon" href="/img/favicon.png" type="image/png" sizes="96x96">
 <link rel="alternate icon" href="/img/logo.ico">
 <link rel="stylesheet" href="/css/main.css?v=ink-1">
-<link rel="stylesheet" href="/css/zh.css?v=han-4">
+<link rel="stylesheet" href="/css/zh.css?v=preprint-1">
 <script>
   // Set the theme before first paint so there is no flash of the wrong colors.
   (function () {
@@ -67,7 +67,7 @@
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "多相湍流中 Hα 纤维状结构的加热",
+      "name": "多相湍流中的冷气体加热",
       "item": "https://mingxuan-liu.github.io/zh/research/multiphase.html"
     }
   ]
@@ -209,9 +209,9 @@
 <main id="main" class="project-page">
       <header class="wrap project-page-header">
         <a class="back-link" href="../research.html">← 返回研究总览</a>
-        <p class="project-number">稿件已完成 · 2026</p>
-        <h1><span class="title-phrase">多相湍流中</span> <span class="title-phrase">Hα 纤维状结构的加热</span></h1>
-        <p class="section-lede">星系团中，冷气体形成的纤维状结构持续发出 Hα 辐射。磁化湍流能否为这些结构提供所需的热量？</p>
+        <p class="project-number">arXiv 预印本 · 2026</p>
+        <h1><span class="title-phrase">多相湍流中的</span><span class="title-phrase">冷气体加热</span></h1>
+        <p class="section-lede">湍流如何将能量输送给高温气体中的冷气体云和纤维状结构？</p>
         <nav class="project-jumps" aria-label="本页导航">
           <a href="#the-result">研究结果</a>
           <a href="#multiphase-interactive">三维交互视图</a>
@@ -228,26 +228,17 @@
           <figcaption>模拟时间为 2.49 个大涡翻转时间。图中三条色带从左至右分别用气体温度、磁场强度和局部欧姆加热率显示同一组纤维状结构。点击可查看 <span class="quantity">3840 × 2758</span> 像素的原图。</figcaption>
         </figure>
         <article class="filament-overview prose" id="the-result">
-          <p>
-            星系团的高温气体中分布着由冷气体构成的纤维状结构，它们在 Hα 谱线上发光。观测到的 Hα 辐射可能强于仅靠气体冷却时每个氢离子复合一次所能产生的辐射。这意味着需要额外的能量持续补充辐射损失。我们想知道，磁化湍流能否将这部分能量输送给冷气体。
-          </p>
-          <p>
-            我们用 Athena++ 进行三维模拟，显式计入电阻率和黏性，追踪磁能和动能转化为热的过程。辐射冷却形成致密的气体凝聚体，气体收缩可以放大其中的磁场，湍流运动则形成电流片，同时使流体发生形变。欧姆耗散和黏性耗散都集中在这些纤维状结构连成的冷气体网络中。
-          </p>
-          <div class="callout">
-            显式计算的耗散功率约有三分之二注入了温度为 <span class="quantity">8,000–30,000 K</span> 的气体。在基准模拟中，运动黏度与磁扩散率相等，黏性耗散贡献了该温区耗散加热功率的约 73%。
-          </div>
-          <p>
-            在 10<sup>4</sup>&nbsp;K 附近，欧姆和黏性加热率之和与辐射冷却率相当，有助于使纤维状结构中的气体维持在这一温度，而热相气体则由另一项加热机制维持。这种耗散可能为超额的 Hα 辐射供能。要定量预测 Hα 谱线的光度，还需要对电离和激发过程进行建模。
-          </p>
-          <p class="project-meta">
-            <em>磁化湍流中 Hα 纤维状结构的耗散加热</em><br>
-            三维磁流体力学模拟，最高有效网格分辨率为 2048<sup>3</sup>。稿件已完成，预印本发布后将补上 arXiv 链接。
-          </p>
+          <p>在星系内部、星系周围和星系团中，冷气体云和纤维状结构与温度高得多的气体共存。冷气体迅速辐射能量，需要持续的加热才能维持。我们研究磁化湍流如何将能量输送给这些冷气体。</p>
+          <p>我们用 Athena++ 对受湍流驱动、同时经历辐射冷却的气体进行三维模拟，显式计入电阻率和黏性，测量磁能和动能转化为热的过程。冷却形成致密结构，气体收缩和湍流运动则放大磁场，并产生陡峭的磁场梯度和速度梯度。欧姆加热和黏性加热集中在冷气体中。</p>
+          <div class="callout">在基准模拟中，约三分之二的耗散加热发生在 <span class="quantity">8,000–30,000 K</span> 的气体中，而这些气体占据的体积不到整个模拟区域的十分之一。</div>
+          <p>在 10<sup>4</sup>&nbsp;K 附近，耗散加热率与辐射冷却率相当。在基准模拟的快照中，注入的湍流功率不到整个模拟区域辐射冷却功率的 3%。湍流能量优先沉积在冷气体中，使冷气体的加热率能够接近其辐射冷却率，而热相气体由另一项加热机制维持。在能够分辨耗散尺度的模拟中，提高分辨率并降低电阻率和黏性系数后，沉积在冷气体中的耗散功率比例仍基本不变。</p>
+          <p>这些结果表明，湍流耗散可以为多相环境中的冷气体提供热源。在星系团中，这些能量可能有助于维持发出 Hα 辐射的纤维状结构。预测 Hα 光度和谱线强度比，仍需要对电离与激发过程进行建模。粒子能否在这些结构内部被加速，也是未来需要研究的问题。</p>
+          <p class="project-meta"><em>磁化多相湍流对冷气体的优先耗散加热</em><br>arXiv 预印本 · 2026。三维磁流体力学模拟，最高有效网格分辨率为 2048<sup>3</sup>。</p>
           <div class="ref-links">
-            <!-- Add the arXiv link here when the manuscript is posted. -->
+            <a class="ref-link" href="https://arxiv.org/abs/2612.12172" target="_blank" rel="noopener">阅读预印本 · arXiv:2612.12172</a>
+            <a class="ref-link" href="https://github.com/Mingxuan-Liu/Filament-Heating" target="_blank" rel="noopener">分析代码与可视化</a>
             <a class="ref-link" href="../publications.html#filament-heating">论文信息</a>
-            <a class="ref-link" href="#native-detail">对比原始分辨率图像</a>
+            <a class="ref-link" href="#native-detail">查看原始分辨率图像</a>
           </div>
         </article>
 

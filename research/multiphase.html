@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Heating Hα filaments in multiphase turbulence | Mingxuan Liu</title>
-<meta name="description" content="Explore Mingxuan Liu’s 3D simulations of how Ohmic and viscous dissipation heat Hα filaments in galaxy clusters, with native-resolution maps and an interactive viewer.">
+<title>Heating cold gas in multiphase turbulence | Mingxuan Liu</title>
+<meta name="description" content="How does magnetized turbulence preferentially heat cold gas? Explore Mingxuan Liu’s arXiv preprint, simulations, maps and interactive 3D viewer.">
 <meta name="author" content="Mingxuan Liu, Yijun Liu">
 <link rel="canonical" href="https://mingxuan-liu.github.io/research/multiphase.html">
 <link rel="alternate" hreflang="en" href="https://mingxuan-liu.github.io/research/multiphase.html">
@@ -16,15 +16,15 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:url" content="https://mingxuan-liu.github.io/research/multiphase.html">
-<meta property="og:title" content="Heating Hα filaments in multiphase turbulence | Mingxuan Liu">
-<meta property="og:description" content="Explore Mingxuan Liu’s 3D simulations of how Ohmic and viscous dissipation heat Hα filaments in galaxy clusters, with native-resolution maps and an interactive viewer.">
+<meta property="og:title" content="Heating cold gas in multiphase turbulence | Mingxuan Liu">
+<meta property="og:description" content="How does magnetized turbulence preferentially heat cold gas? Explore Mingxuan Liu’s arXiv preprint, simulations, maps and interactive 3D viewer.">
 <meta property="og:image" content="https://mingxuan-liu.github.io/img/pubs/filament-cover-2048-ohmic.webp">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="862">
 <meta property="og:image:alt" content="Temperature, magnetic field strength and Ohmic heating in a 2048³ simulation of cluster filaments.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Heating Hα filaments in multiphase turbulence | Mingxuan Liu">
-<meta name="twitter:description" content="Explore Mingxuan Liu’s 3D simulations of how Ohmic and viscous dissipation heat Hα filaments in galaxy clusters, with native-resolution maps and an interactive viewer.">
+<meta name="twitter:title" content="Heating cold gas in multiphase turbulence | Mingxuan Liu">
+<meta name="twitter:description" content="How does magnetized turbulence preferentially heat cold gas? Explore Mingxuan Liu’s arXiv preprint, simulations, maps and interactive 3D viewer.">
 <meta name="twitter:image" content="https://mingxuan-liu.github.io/img/pubs/filament-cover-2048-ohmic.webp">
 <meta name="twitter:image:alt" content="Temperature, magnetic field strength and Ohmic heating in a 2048³ simulation of cluster filaments.">
 <link rel="me" href="https://orcid.org/0009-0009-1522-9581">
@@ -59,7 +59,7 @@
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Research", "item": "https://mingxuan-liu.github.io/research.html" },
-    { "@type": "ListItem", "position": 2, "name": "Heating Hα filaments in multiphase turbulence", "item": "https://mingxuan-liu.github.io/research/multiphase.html" }
+    { "@type": "ListItem", "position": 2, "name": "Heating cold gas in multiphase turbulence", "item": "https://mingxuan-liu.github.io/research/multiphase.html" }
   ]
 }
 </script>
@@ -199,9 +199,9 @@
 <main id="main" class="project-page">
       <header class="wrap project-page-header">
         <a class="back-link" href="../research.html">← All research projects</a>
-        <p class="project-number">Manuscript completed · 2026</p>
-        <h1>Heating Hα filaments in multiphase turbulence</h1>
-        <p class="section-lede">Can magnetized turbulence supply the heat that keeps cold filaments glowing in galaxy clusters?</p>
+        <p class="project-number">arXiv preprint · 2026</p>
+        <h1>Heating cold gas in multiphase turbulence</h1>
+        <p class="section-lede">How does turbulent energy reach the cold clouds and filaments embedded in much hotter gas?</p>
         <nav class="project-jumps" aria-label="On this project page">
           <a href="#the-result">The science</a>
           <a href="#multiphase-interactive">3D viewer</a>
@@ -221,39 +221,48 @@
         </figure>
         <article class="filament-overview prose" id="the-result">
           <p>
-            Cold filaments thread the hot atmospheres of galaxy clusters and glow in Hα.
-            Their emission can exceed what newly cooling gas would produce by recombining
-            just once, so something must keep replacing the energy they radiate. We ask
-            whether magnetized turbulence can deliver that heat to the cold gas.
+            Cold clouds and filaments coexist with much hotter gas within galaxies,
+            around galaxies, and in galaxy clusters. They radiate energy rapidly,
+            so sustaining them requires a continuing supply of heat. We investigate
+            how magnetized turbulence delivers energy to this cold component.
           </p>
           <p>
-            Using three-dimensional Athena++ simulations with explicit resistivity and viscosity,
-            we follow magnetic and kinetic energy as they turn into heat. Radiative cooling
-            creates dense condensations, contraction can amplify their magnetic fields, and
-            turbulent motions produce current sheets and velocity strain. Both Ohmic and
-            viscous dissipation become concentrated in this cold, filamentary network.
+            Using three-dimensional Athena++ simulations of driven, radiatively cooling gas,
+            we measure how explicit resistivity and viscosity convert magnetic and kinetic
+            energy into heat. Cooling forms dense structures, while contraction and
+            turbulent motions amplify magnetic fields and create sharp magnetic and
+            velocity gradients. Ohmic and viscous heating concentrate in the cold gas.
           </p>
           <div class="callout">
-            About two thirds of the explicitly dissipated power goes into gas at
-            8,000&ndash;30,000 K. In the fiducial run, viscous dissipation supplies about
-            73% of the heating in this temperature range, with equal viscosity and
-            magnetic diffusivity.
+            In the fiducial run, about two thirds of the dissipative heating goes into gas at
+            <span class="quantity">8,000–30,000 K</span>, even though it occupies
+            less than one tenth of the simulated volume.
           </div>
           <p>
-            The combined heating becomes comparable to radiative cooling near
-            10<sup>4</sup> K, helping sustain gas at filament temperatures while a separate
-            heating term maintains the hot phase. This provides a possible energy source for
-            the excess Hα emission; predicting the line luminosity itself will require
-            ionization and excitation modeling.
+            Near 10<sup>4</sup>&nbsp;K, dissipative heating becomes comparable to radiative
+            cooling. In the fiducial snapshot, the injected turbulent power is less than
+            3% of the cooling power integrated over the entire domain. Preferential
+            heating of cold gas makes this possible, while a separate heating term
+            maintains the hot phase. The fraction of dissipative power deposited in
+            cold gas remains nearly constant as resolution increases and the
+            resistivity and viscosity decrease in the resolved regime.
+          </p>
+          <p>
+            These results support turbulent dissipation as a heat source for cold gas
+            across multiphase environments. In galaxy clusters, this energy could help
+            sustain Hα-emitting filaments. Predicting the Hα luminosity and line ratios
+            still requires ionization and excitation modeling. Whether particles can
+            be accelerated within these structures is a question for future work.
           </p>
           <p class="project-meta">
-            <em>Dissipative Heating of Hα Filaments in Magnetized Turbulence</em><br>
-            Three-dimensional MHD simulations, up to an effective 2048<sup>3</sup> grid.
-            Manuscript completed; arXiv link forthcoming.
+            <em>Preferential Dissipative Heating of Cold Gas in Magnetized Multiphase Turbulence</em><br>
+            arXiv preprint · 2026. Three-dimensional MHD simulations,
+            up to an effective 2048<sup>3</sup> grid.
           </p>
           <div class="ref-links">
-            <!-- Add the arXiv link here when the manuscript is posted. -->
-            <a class="ref-link" href="../publications.html#filament-heating">Manuscript details</a>
+            <a class="ref-link" href="https://arxiv.org/abs/2612.12172" target="_blank" rel="noopener">Read the preprint · arXiv:2612.12172</a>
+            <a class="ref-link" href="https://github.com/Mingxuan-Liu/Filament-Heating" target="_blank" rel="noopener">Analysis code &amp; visualizations</a>
+            <a class="ref-link" href="../publications.html#filament-heating">Paper details</a>
             <a class="ref-link" href="#native-detail">Explore native detail</a>
           </div>
         </article>
